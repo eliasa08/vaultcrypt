@@ -105,4 +105,5 @@ To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
 
 ## License
 
-Released under the MIT License. See [LICENSE](LICENSE).
+Released under the MIT License. See [LICENSE](LICENSE). 
+Contact the author at eliasadam12@outlook.com
